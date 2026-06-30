@@ -1,0 +1,5 @@
+com\swiggy\gateway\filter\LoggingFilter.class
+com\swiggy\gateway\config\CorsConfig.class
+com\swiggy\gateway\filter\JwtAuthenticationFilter.class
+com\swiggy\gateway\util\JwtUtil.class
+com\swiggy\gateway\ApiGatewayApplication.class

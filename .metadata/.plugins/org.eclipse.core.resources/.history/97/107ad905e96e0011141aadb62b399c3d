@@ -1,0 +1,5 @@
+package com.swiggy.order.exception;
+
+public class ErrorResponse {
+
+}
